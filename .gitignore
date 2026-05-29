@@ -1,0 +1,25 @@
+# Security: Ignore environment variable files containing secrets
+.env
+*.env.local
+
+# Binaries: Ignore compiled Go executables
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# If you compile your app to a specific binary name (e.g., 'myapp'), add it below:
+/myapp
+
+# Architecture specific extensions
+*.test
+*.prof
+
+# OS specific files (optional but highly recommended)
+.DS_Store
+Thumbs.db
+# Security
+/tmp
+
+# JetBrains/GoLand IDE configs
+.idea/
